@@ -13,8 +13,11 @@ Personal blog for Justin Bonjour (N0JBE). Plain black-and-green terminal-style s
 layout: post
 title: "Your title here"
 date: 2026-11-15
+tags: [radio, projects]
 ---
 ```
+
+   `tags:` is optional. Tags show as small `#tag` links under the post date and are listed at `/tags/`.
 
 3. Write the post in Markdown under that block.
 4. Commit on a branch, open a PR to `main`, merge when it looks good.
